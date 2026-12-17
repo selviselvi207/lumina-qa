@@ -1,0 +1,13 @@
+Lumina Q&A — Ready to Open in Brave / Chrome / Edge
+====================================================
+
+1. Double-click index.html to open Lumina Q&A directly in Brave (no server or install needed).
+2. Features ready immediately inside Brave:
+   - Live Q&A (real-time web knowledge, weather, dictionary, deep follow-up details)
+   - URL Inspector (paste any https:// URL for complete site details & visual preview)
+   - Image Studio (renders actual visual photos & artwork directly — never raw links)
+   - Document Q&A (upload PDF, DOCX, TXT, or MD files)
+
+Optional Full-Stack Source:
+The /fullstack-source folder contains the complete React + Express + Gemini Node.js codebase
+if you want to run it with `npm install && npm run dev`.

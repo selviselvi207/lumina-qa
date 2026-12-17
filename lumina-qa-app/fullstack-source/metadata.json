@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Q&A",
+  "description": "Live web-grounded Q&A, deep URL intelligence, direct visual image responses, document Q&A, and one-click ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
